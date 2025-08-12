@@ -1,0 +1,50 @@
+body{
+  background: linear-gradient(140deg, #0061f2 0%, #ff1100 100%);
+  height: 100vh;
+  width: 100vw;
+}
+main {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1, h4 {
+  padding: 15px;
+  text-align: center;
+  max-width: 80%;
+  margin: auto;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.square {
+  width: 70%;
+  background: turquoise;
+  border: 0.5vh solid black;
+  border-radius: 5px;
+  padding: 10px;
+  text-align: justify;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.square:first-letter {
+  float: left;
+  font-size: 6vh;
+  line-height: 1;
+  padding-right: 1vw;
+  font-weight: bold;
+}
+
+input[type="checkbox"]:checked+label+.square {
+  border: 0.5vh solid greenyellow;
+  background: rgba(255, 0, 0, 0);
+  color: white;
+}
